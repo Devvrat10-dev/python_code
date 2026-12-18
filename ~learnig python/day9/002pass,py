@@ -1,0 +1,8 @@
+def main():
+    number=float(input("How many marks you got?"))
+    if number>=35:
+        print("You pass!")
+    else:
+        print("Good Job! You Have Devoted Your Life To Faliure.................")
+
+main()    

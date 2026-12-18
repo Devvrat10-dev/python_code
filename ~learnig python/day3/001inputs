@@ -1,0 +1,19 @@
+def main():
+    name="devvrat"
+    # print(name)
+
+    age=11
+    # print(age)
+    # print("My name is",name,"And my age is",age)
+
+    city="number1x1x1x1x1x1x"
+    # 11 years devvrat is live in mumbai
+
+    print(age,"years",name,"is live in",city)
+    
+
+
+
+
+
+main()

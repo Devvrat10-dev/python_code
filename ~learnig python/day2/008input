@@ -1,0 +1,6 @@
+def main():
+   name = input("what is your name ?")
+   print("I will kill you",name)
+    
+
+main()
